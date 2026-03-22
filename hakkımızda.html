@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkımızda | Işıldaklar Hafriyat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0A0A0B; color: white; overflow-x: hidden; }
+        .glass-nav { background: rgba(10, 10, 11, 0.85); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .about-image { border-radius: 3rem; border: 1px solid rgba(255,255,255,0.05); transition: all 0.5s; }
+        .about-image:hover { transform: scale(1.02); border-color: #FBBF24; }
+    </style>
+</head>
+<body>
+
+ <nav class="fixed top-0 left-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold flex items-center gap-2 group">
+                <i data-lucide="hard-hat" class="text-yellow-500 group-hover:rotate-12 transition-transform"></i>
+                <a href="index.html">IŞILDAKLAR <span class="font-light text-gray-400">HAFRİYAT</span></a>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+                <a href="index.html" class="hover:text-yellow-500 transition">Ana Sayfa</a>
+                <a href="hakkımızda.html" class="hover:text-yellow-500">Hakkımızda</a>
+                <a href="makineler.html" class="hover:text-yellow-500 transition">Makinelerimiz</a>
+                <a href="hizmetler.html" class="hover:text-yellow-500 transition">Hizmetler</a>
+                <a href="iletisim.html" class="hover:text-yellow-500 transition">İletişim</a>
+            </div>
+            <a href="iletisim.html" class="bg-yellow-500 text-black px-6 py-2.5 rounded-xl font-bold text-sm hover:bg-white transition">Teklif Al</a>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-20 bg-[#0D0D0F] text-center px-6 relative border-b border-white/5">
+        <div data-aos="fade-down">
+            <h1 class="text-5xl md:text-8xl font-black mb-6 tracking-tighter italic uppercase">BİZ <span class="text-yellow-500">KİMİZ?</span></h1>
+            <p class="text-gray-500 max-w-2xl mx-auto text-xl font-light">Yerin altından göğe yükselen projelerin sarsılmaz temeliyiz.</p>
+        </div>
+    </header>
+
+    <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div class="order-2 lg:order-1" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200" class="about-image w-full h-[600px] object-cover shadow-2xl">
+            </div>
+            <div class="order-1 lg:order-2" data-aos="fade-left">
+                <span class="text-yellow-500 font-black tracking-widest text-xs uppercase mb-4 block underline decoration-2 underline-offset-8">GÜCÜN MERKEZİ</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-8 leading-tight uppercase italic">Işıldak Hafriyat: <br> Profesyonelliğin <span class="text-yellow-500 italic">Zirvesi</span></h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                    Işıldak Hafriyat olarak, kurulduğumuz günden bu yana inşaat sektörünün en zorlu aşaması olan hafriyat ve zemin hazırlığında uzmanlaştık. İstanbul'dan Anadolu'nun dört bir yanına kadar geniş bir coğrafyada, en derin temelleri büyük bir titizlikle kazıyoruz.
+                </p>
+                <p class="text-gray-400 text-lg leading-relaxed mb-10">
+                    Sadece toprak kazmıyor, güven inşa ediyoruz. Modern makine parkurumuz ve sertifikalı operatör kadromuzla, zamanın en kıymetli hazine olduğunun bilincindeyiz. Projelerinizi tam vaktinde ve sıfır hata payı ile teslim etmek bizim temel ilkemizdir.
+                </p>
+                
+                <div class="grid grid-cols-2 gap-10">
+                    <div>
+                        <h4 class="text-3xl font-black text-yellow-500 mb-2">15+</h4>
+                        <p class="text-gray-500 font-bold uppercase text-xs tracking-widest">Yıllık Tecrübe</p>
+                    </div>
+                    <div>
+                        <h4 class="text-3xl font-black text-yellow-500 mb-2">500+</h4>
+                        <p class="text-gray-500 font-bold uppercase text-xs tracking-widest">Tamamlanan Proje</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#0D0D0F] border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="text-center group" data-aos="fade-up">
+                <div class="bg-yellow-500/10 w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:bg-yellow-500 group-hover:text-black transition-all">
+                    <i data-lucide="shield-check" size="40"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Maksimum Güvenlik</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">İş sağlığı ve güvenliğini bir prosedür değil, yaşam biçimi olarak görüyoruz.</p>
+            </div>
+            <div class="text-center group" data-aos="fade-up" data-aos-delay="100">
+                <div class="bg-yellow-500/10 w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:bg-yellow-500 group-hover:text-black transition-all">
+                    <i data-lucide="clock" size="40"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Zamanında Teslim</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">Şantiye takvimine sadık kalarak projelerin aksamadan ilerlemesini sağlıyoruz.</p>
+            </div>
+            <div class="text-center group" data-aos="fade-up" data-aos-delay="200">
+                <div class="bg-yellow-500/10 w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:bg-yellow-500 group-hover:text-black transition-all">
+                    <i data-lucide="leaf" size="40"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Çevre Hassasiyeti</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">Hafriyat atıklarını resmi döküm sahalarına taşıyarak doğayı koruyoruz.</p>
+            </div>
+        </div>
+    </section>
+
+     <footer id="iletisim" class="bg-[#050505] pt-20 pb-10 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+            <div>
+                <h4 class="text-2xl font-bold mb-6">IŞILDAK HAFRİYAT</h4>
+                <p class="text-gray-500 leading-relaxed">
+                    Sektördeki tecrübemiz ve geniş makine çeşitliliğimiz ile Türkiye'nin dört bir yanında güven inşa ediyoruz.
+                </p>
+            </div>
+            <div>
+                <h5 class="font-bold text-white mb-6 uppercase tracking-widest text-sm">İletişim</h5>
+                <p class="text-gray-500 flex items-center gap-3 mb-4">
+                    <i data-lucide="map-pin" size="18" class="text-yellow-500"></i> İstanbul, Türkiye
+                </p>
+                <p class="text-gray-500 flex items-center gap-3">
+                    <i data-lucide="phone" size="18" class="text-yellow-500"></i> +90 (532) 563 98 66
+                </p>
+            </div>
+        </div>
+        <div class="text-center text-gray-700 text-xs border-t border-white/5 pt-10">
+            &copy; 2026 Işıldak Hafriyat. Tüm Hakları Saklıdır.
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ once: true, duration: 1000 }); lucide.createIcons();</script>
+</body>
+</html>

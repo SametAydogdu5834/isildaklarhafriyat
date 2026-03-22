@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parkurumuz | Işıldak Hafriyat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0A0A0B; color: white; overflow-x: hidden; }
+        .glass-nav { background: rgba(10, 10, 11, 0.85); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .spec-line { border-bottom: 1px border-white/5; padding-bottom: 12px; margin-bottom: 12px; }
+        .machine-image { filter: grayscale(20%); transition: all 0.6s ease; }
+        .machine-image:hover { filter: grayscale(0%); transform: scale(1.02); }
+    </style>
+</head>
+<body>
+
+<nav class="fixed top-0 left-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold flex items-center gap-2 group">
+                <i data-lucide="hard-hat" class="text-yellow-500 group-hover:rotate-12 transition-transform"></i>
+                <a href="index.html">IŞILDAKLAR <span class="font-light text-gray-400">HAFRİYAT</span></a>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+                <a href="index.html" class="hover:text-yellow-500 transition">Ana Sayfa</a>
+                <a href="hakkımızda.html" class="hover:text-yellow-500">Hakkımızda</a>
+                <a href="makineler.html" class="hover:text-yellow-500 transition">Makinelerimiz</a>
+                <a href="hizmetler.html" class="hover:text-yellow-500 transition">Hizmetler</a>
+                <a href="iletisim.html" class="hover:text-yellow-500 transition">İletişim</a>
+            </div>
+            <a href="iletisim.html" class="bg-yellow-500 text-black px-6 py-2.5 rounded-xl font-bold text-sm hover:bg-white transition">Teklif Al</a>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-24 bg-[#0D0D0F] text-center px-6 border-b border-white/5">
+        <div data-aos="fade-down">
+            <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tighter"><span class="text-yellow-500">MAKİNELERİMİZ</span></h1>
+            <p class="text-gray-500 max-w-2xl mx-auto text-xl italic font-light leading-relaxed">
+                Sadece makine değil, projelerinizin yükünü omuzlayan teknolojik devler.
+            </p>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-6 py-24 space-y-40">
+
+        <section class="flex flex-col lg:flex-row items-center gap-16" data-aos="fade-up">
+            <div class="lg:w-1/2 overflow-hidden rounded-[3rem] border border-white/10 shadow-2xl shadow-yellow-500/5">
+                <img src="paletli-ekskavatorler-336d-l-caterpillar(1)-Photoroom.png" class="machine-image w-full h-[500px] object-cover">
+            </div>
+            <div class="lg:w-1/2">
+                <span class="text-yellow-500 font-black tracking-widest text-xs uppercase mb-4 block">AĞIR HİZMET GRUBU</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-8 uppercase tracking-tighter">CAT 336D L <br> <span class="font-light text-gray-400 italic">PALETLİ EKSKAVATÖR</span></h2>
+                
+                <div class="grid grid-cols-2 gap-8 mb-10">
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Ağırlık</p>
+                        <p class="text-2xl font-bold">36.5 TON</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Motor Gücü</p>
+                        <p class="text-2xl font-bold">268 HP</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Kova Kapasitesi</p>
+                        <p class="text-2xl font-bold">2.4 m³</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Derinlik</p>
+                        <p class="text-2xl font-bold">7.5 METRE</p>
+                    </div>
+                </div>
+                <p class="text-gray-400 leading-relaxed mb-8">
+                    Her türlü arazi koşulunda yüksek verimlilik sağlayan CAT 336D, derin temel kazılarında ve büyük ölçekli hafriyat nakliyesinde projemizin en büyük gücüdür.
+                </p>
+                <a href="iletisim.html" class="inline-flex items-center gap-2 text-yellow-500 font-bold hover:text-white transition">
+                    TEKNİK DETAY SOR <i data-lucide="arrow-right" size="18"></i>
+                </a>
+            </div>
+        </section>
+
+        <section class="flex flex-col lg:flex-row-reverse items-center gap-16" data-aos="fade-up">
+            <div class="lg:w-1/2 overflow-hidden rounded-[3rem] border border-white/10 shadow-2xl shadow-yellow-500/5">
+                <img src="VOLVO-Photoroom.png" class="machine-image w-full h-[500px] object-cover">
+            </div>
+            <div class="lg:w-1/2">
+                <span class="text-yellow-500 font-black tracking-widest text-xs uppercase mb-4 block">YÜKLEME GRUBU</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-8 uppercase tracking-tighter">VOLVO L180H <br> <span class="font-light text-gray-400 italic">TEKERLEKLİ YÜKLEYİCİ</span></h2>
+                
+                <div class="grid grid-cols-2 gap-8 mb-10">
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Kova Hacmi</p>
+                        <p class="text-2xl font-bold">4.8 m³</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Operasyonel Ağırlık</p>
+                        <p class="text-2xl font-bold">29.5 TON</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Maks. Devirme Yükü</p>
+                        <p class="text-2xl font-bold">18.5 TON</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Sanzıman</p>
+                        <p class="text-2xl font-bold">APS SMART</p>
+                    </div>
+                </div>
+                <p class="text-gray-400 leading-relaxed mb-8">
+                    Hızlı yükleme çevrimleri ve düşük yakıt tüketimi ile Volvo L180H, stok sahalarındaki en hızlı ve en çevik operatörümüzdür.
+                </p>
+                <a href="iletisim.html" class="inline-flex items-center gap-2 text-yellow-500 font-bold hover:text-white transition">
+                    MUSAİTLİK DURUMU SOR <i data-lucide="arrow-right" size="18"></i>
+                </a>
+            </div>
+        </section>
+
+        <section class="flex flex-col lg:flex-row items-center gap-16" data-aos="fade-up">
+            <div class="lg:w-1/2 overflow-hidden rounded-[3rem] border border-white/10 shadow-2xl shadow-yellow-500/5">
+                <img src="buldozerler-d155ax-8e0-komatsu.png" class="machine-image w-full h-[500px] object-cover">
+            </div>
+            <div class="lg:w-1/2">
+                <span class="text-yellow-500 font-black tracking-widest text-xs uppercase mb-4 block">TESVİYE GRUBU</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-8 uppercase tracking-tighter">KOMATSU D155 <br> <span class="font-light text-gray-400 italic">PALETLİ DOZER</span></h2>
+                
+                <div class="grid grid-cols-2 gap-8 mb-10">
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Bıçak Kapasitesi</p>
+                        <p class="text-2xl font-bold">9.4 m³</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Beygir Gücü</p>
+                        <p class="text-2xl font-bold">354 HP</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Palet Genişliği</p>
+                        <p class="text-2xl font-bold">610 MM</p>
+                    </div>
+                    <div class="spec-line border-b border-white/10 pb-4">
+                        <p class="text-gray-500 text-xs font-bold uppercase mb-1">Şanzıman Tipi</p>
+                        <p class="text-2xl font-bold">TORQFLOW</p>
+                    </div>
+                </div>
+                <p class="text-gray-400 leading-relaxed mb-8">
+                    Zorlu zeminlerde dekapaj ve serme işlerinin en güçlü oyuncusu. Engebeli arazileri inşaata hazır hale getirmek için tasarlandı.
+                </p>
+                <a href="iletisim.html" class="inline-flex items-center gap-2 text-yellow-500 font-bold hover:text-white transition">
+                    PROJE İÇİN TEKLİF AL <i data-lucide="arrow-right" size="18"></i>
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+     <footer id="iletisim" class="bg-[#050505] pt-20 pb-10 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+            <div>
+                <h4 class="text-2xl font-bold mb-6">IŞILDAK HAFRİYAT</h4>
+                <p class="text-gray-500 leading-relaxed">
+                    Sektördeki tecrübemiz ve geniş makine çeşitliliğimiz ile Türkiye'nin dört bir yanında güven inşa ediyoruz.
+                </p>
+            </div>
+            <div>
+                <h5 class="font-bold text-white mb-6 uppercase tracking-widest text-sm">İletişim</h5>
+                <p class="text-gray-500 flex items-center gap-3 mb-4">
+                    <i data-lucide="map-pin" size="18" class="text-yellow-500"></i> İstanbul, Türkiye
+                </p>
+                <p class="text-gray-500 flex items-center gap-3">
+                    <i data-lucide="phone" size="18" class="text-yellow-500"></i> +90 (532) 563 98 66
+                </p>
+            </div>
+        </div>
+        <div class="text-center text-gray-700 text-xs border-t border-white/5 pt-10">
+            &copy; 2026 Işıldak Hafriyat. Tüm Hakları Saklıdır.
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ once: true, duration: 1000 }); lucide.createIcons();</script>
+</body>
+</html>
